@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#101827" />
+  <title>Client Card Portal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar"><div class="brand"><span class="brand-mark">C</span><span>CLIENT <b>PORTAL</b></span></div><span class="secure"><i></i> SECURE PORTAL</span></header>
+    <section class="intro"><p class="eyebrow">PRIVATE CLIENT ACCESS</p><h1>Your card,<br/><span>in one place.</span></h1><p class="sub">Access your card information and available balance.</p></section>
+    <section class="panel" id="loginPanel">
+      <div class="panel-head"><div><p class="eyebrow">IDENTITY VERIFICATION</p><h2>Access your account</h2></div><div class="lock">⌑</div></div>
+      <label for="accessCode">Access code</label><div class="input-wrap"><input id="accessCode" type="password" autocomplete="off" placeholder="Enter your access code"/><button id="toggleCode" class="icon-btn" type="button" aria-label="Show code">◉</button></div>
+      <button id="loginBtn" class="primary">Continue <span>→</span></button><p class="hint" id="loginHint">Enter the access code provided to you.</p>
+    </section>
+    <section class="panel card-panel hidden" id="cardPanel">
+      <div class="panel-head"><div><p class="eyebrow">ACCOUNT OVERVIEW</p><h2>Card details</h2></div><span class="active-tag"><i></i> ACTIVE</span></div>
+      <div class="visa-card"><div class="card-top"><span class="card-brand">VISA</span><span class="chip"><span></span></span></div><p class="number" id="cardNumber">•••• •••• •••• ••••</p><div class="card-bottom"><div><small>CARD HOLDER</small><p id="cardHolder">CLIENT</p></div><div><small>EXPIRES</small><p id="expiry">MM/YY</p></div><div class="visa-word">VISA</div></div></div>
+      <div class="details"><div class="detail"><div><small>Card number</small><strong id="numberValue">•••• •••• •••• ••••</strong></div><button class="text-btn" id="copyNumber">COPY</button></div><div class="detail"><div><small>Expiry date</small><strong id="expiryValue">MM/YY</strong></div></div><div class="detail"><div><small>Security code</small><strong id="securityValue">•••</strong></div><button class="text-btn" id="toggleSecurity">SHOW</button></div></div>
+      <div class="balance"><div><small>AVAILABLE BALANCE</small><p id="balance">$0.00</p></div><span class="balance-icon">$</span></div>
+      <button id="logoutBtn" class="secondary">Sign out</button>
+    </section>
+    <footer><span>© <span id="year"></span> Client Portal</span><span>Private access</span></footer>
+  </main>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="clients.js"></script><script src="app.js"></script>
+</body>
+</html>
