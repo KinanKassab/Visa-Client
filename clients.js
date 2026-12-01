@@ -3,9 +3,9 @@ const CLIENT = {
   // Demo access code; replace with a server-side authentication method for real use.
   accessCode: "482913",
   cardholder: "SAMPLE CLIENT",
-  cardNumber: "4111 1111 1111 1111",
-  expiry: "08/29",
-  securityCode: "123", // placeholder only
-  balance: 250.00,
+  cardNumber: "4549 2418 8265 1466",
+  expiry: "12/31",
+  securityCode: "113", // placeholder only
+  balance: 26.7,
   currency: "USD"
 };
