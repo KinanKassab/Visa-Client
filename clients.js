@@ -6,6 +6,6 @@ const CLIENT = {
   cardNumber: "4549 2418 8265 1466",
   expiry: "12/31",
   securityCode: "113", // placeholder only
-  balance: 17.55,
+  balance: 0.31,
   currency: "USD"
 };
